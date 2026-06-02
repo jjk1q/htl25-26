@@ -1,0 +1,14 @@
+C:\Users\artem\Desktop\htl\052\bin\Debug\net9.0\052.exe
+C:\Users\artem\Desktop\htl\052\bin\Debug\net9.0\052.deps.json
+C:\Users\artem\Desktop\htl\052\bin\Debug\net9.0\052.runtimeconfig.json
+C:\Users\artem\Desktop\htl\052\bin\Debug\net9.0\052.dll
+C:\Users\artem\Desktop\htl\052\bin\Debug\net9.0\052.pdb
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\052.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\052.AssemblyInfoInputs.cache
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\052.AssemblyInfo.cs
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\052.csproj.CoreCompileInputs.cache
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\052.dll
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\refint\052.dll
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\052.pdb
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\052.genruntimeconfig.cache
+C:\Users\artem\Desktop\htl\052\obj\Debug\net9.0\ref\052.dll
