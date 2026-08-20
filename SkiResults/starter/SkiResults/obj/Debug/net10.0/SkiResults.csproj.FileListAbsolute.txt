@@ -1,0 +1,16 @@
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\bin\Debug\net10.0\SkiResults.exe
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\bin\Debug\net10.0\results_run1.csv
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\bin\Debug\net10.0\results_run2.csv
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\bin\Debug\net10.0\SkiResults.deps.json
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\bin\Debug\net10.0\SkiResults.runtimeconfig.json
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\bin\Debug\net10.0\SkiResults.dll
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\bin\Debug\net10.0\SkiResults.pdb
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\SkiResults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\SkiResults.AssemblyInfoInputs.cache
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\SkiResults.AssemblyInfo.cs
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\SkiResults.csproj.CoreCompileInputs.cache
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\SkiResults.dll
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\refint\SkiResults.dll
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\SkiResults.pdb
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\SkiResults.genruntimeconfig.cache
+C:\Users\artem\Desktop\Summer\SkiResults\starter\SkiResults\obj\Debug\net10.0\ref\SkiResults.dll

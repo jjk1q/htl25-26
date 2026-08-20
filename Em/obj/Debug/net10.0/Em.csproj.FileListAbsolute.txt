@@ -1,0 +1,15 @@
+C:\Users\artem\Desktop\Summer\Em\bin\Debug\net10.0\Em.exe
+C:\Users\artem\Desktop\Summer\Em\bin\Debug\net10.0\Em.deps.json
+C:\Users\artem\Desktop\Summer\Em\bin\Debug\net10.0\Em.runtimeconfig.json
+C:\Users\artem\Desktop\Summer\Em\bin\Debug\net10.0\Em.dll
+C:\Users\artem\Desktop\Summer\Em\bin\Debug\net10.0\Em.pdb
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\Em.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\Em.AssemblyInfoInputs.cache
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\Em.AssemblyInfo.cs
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\Em.csproj.CoreCompileInputs.cache
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\Em.dll
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\refint\Em.dll
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\Em.pdb
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\Em.genruntimeconfig.cache
+C:\Users\artem\Desktop\Summer\Em\obj\Debug\net10.0\ref\Em.dll
+C:\Users\artem\Desktop\Summer\Em\bin\Debug\net10.0\Games.csv

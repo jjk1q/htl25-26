@@ -1,0 +1,14 @@
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\bin\Debug\net9.0\Roman.exe
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\bin\Debug\net9.0\Roman.deps.json
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\bin\Debug\net9.0\Roman.runtimeconfig.json
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\bin\Debug\net9.0\Roman.dll
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\bin\Debug\net9.0\Roman.pdb
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\Roman.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\Roman.AssemblyInfoInputs.cache
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\Roman.AssemblyInfo.cs
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\Roman.csproj.CoreCompileInputs.cache
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\Roman.dll
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\refint\Roman.dll
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\Roman.pdb
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\Roman.genruntimeconfig.cache
+C:\Users\artem\desktop\summer\romanNumerals\starter\starter\roman\obj\Debug\net9.0\ref\Roman.dll
