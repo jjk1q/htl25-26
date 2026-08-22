@@ -1,0 +1,14 @@
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\bin\Debug\net9.0\FileConverter.exe
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\bin\Debug\net9.0\FileConverter.deps.json
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\bin\Debug\net9.0\FileConverter.runtimeconfig.json
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\bin\Debug\net9.0\FileConverter.dll
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\bin\Debug\net9.0\FileConverter.pdb
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\FileConverter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\FileConverter.AssemblyInfoInputs.cache
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\FileConverter.AssemblyInfo.cs
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\FileConverter.csproj.CoreCompileInputs.cache
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\FileConverter.dll
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\refint\FileConverter.dll
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\FileConverter.pdb
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\FileConverter.genruntimeconfig.cache
+C:\Users\artem\Downloads\starter (7)\starter\FileConverter\obj\Debug\net9.0\ref\FileConverter.dll
